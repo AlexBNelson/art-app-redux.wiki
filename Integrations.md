@@ -1,3 +1,4 @@
 -https://mail.zoho.com
 -https://hook.io/
 -https://eu.jotform.com/
+-https://console.cloud.google.com/home/
