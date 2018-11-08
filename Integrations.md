@@ -1,0 +1,3 @@
+-https://mail.zoho.com
+-https://hook.io/
+-https://eu.jotform.com/
