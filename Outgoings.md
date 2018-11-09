@@ -1,0 +1,2 @@
+-Google cloud $300 for 12 months free -roughly £100/month estimated
+-Domain $10/year
